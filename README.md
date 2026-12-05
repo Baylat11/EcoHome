@@ -23,11 +23,11 @@
 - `open_meteo_air_quality.csv` — почасовые концентрации (`PM2.5`, `PM10`, `NO2`, `O3`, `CO`, `SO2`) за год по всем 24 геозонам.
 
 ## ML-модели
-1. **Прогноз `PM2.5` на 24 часа вперёд** — регрессия временных рядов (`Naive Baseline`, `Ridge`, `LightGBM`) со строгим временным разделением данных без утечки из будущего.
-2. **Кластеризация геозон Москвы** — `K-Means` для разделения зон города на 3–4 экологических профиля.
+1. **Прогноз `PM2.5` на 24 часа вперёд**
+2. **Кластеризация геозон Москвы**
 
 ## Стек
-- **ML и обработка данных:** Python, `pandas`, `numpy`, `scikit-learn`, `lightgbm`, Jupyter Notebook
+- **ML и обработка данных:** Python, `pandas`, `numpy`, `scikit-learn`, Jupyter Notebook
 - **Backend:** `FastAPI`
 - **Frontend:** `React`, `TypeScript`, `Tailwind CSS`, `Leaflet`, `Recharts`
 
